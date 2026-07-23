@@ -12,7 +12,7 @@ window.API = (function () {
 
   var CONFIG = {
     // Cole aqui a URL /exec do Apps Script (Implantar > App da Web). Vazio = modo demo.
-    apps_script_url: '',
+    apps_script_url: 'https://script.google.com/macros/s/AKfycbx_DJaZpRtCvM42TOKuEoTCUSEYwcyt5TOMI5kEHXL_wsyHsQoCMJq4a-Ja147AbULr/exec',
     // Hora (0-23) a partir da qual o modal de check-in aparece para a equipe.
     checkin_hora: 17,
     // Link externo de assinatura (paywall). Ex.: link do MercadoPago.
